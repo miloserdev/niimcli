@@ -1,6 +1,6 @@
 # niimcli
 
-**English** | [简体中文](README_CN.md)
+**English** | [简体中文](https://github.com/miloserdev/niimcli/blob/master/docs/README_CN.md)
 
 A CLI for Niimbot thermal label printers, written in pure C: libc, `termios`,
 and Linux sockets only. No external dependencies — it ships its own PNG/DEFLATE
@@ -124,7 +124,7 @@ info`.
 
 ## License
 
-MIT, see [LICENSE](../LICENSE).
+MIT, see [LICENSE](https://github.com/miloserdev/niimcli/blob/master/LICENSE).
 
 Protocol commands come from public documentation and reverse engineering (see
 Acknowledgements). The implementation itself is original code.

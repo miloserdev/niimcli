@@ -1,6 +1,6 @@
 # niimcli
 
-[English](README_EN.md) | **简体中文**
+[English](https://github.com/miloserdev/niimcli/blob/master/docs/README_EN.md) | **简体中文**
 
 用于 Niimbot 热敏标签打印机的命令行工具，使用纯 C 编写：仅依赖 libc、
 `termios` 和 Linux 套接字。无任何外部依赖——自带 PNG/DEFLATE 解码器、
@@ -121,7 +121,7 @@ sudo ./niimcli -m auto -c bluetooth -a AA:BB:CC:DD:EE:FF -i examples/48x30mm_300
 
 ## 许可证
 
-MIT，见 [LICENSE](../LICENSE)。
+MIT，见 [LICENSE](https://github.com/miloserdev/niimcli/blob/master/LICENSE)。
 
 协议命令来自公开文档与逆向工程（见致谢）。本项目代码为独立实现。
 
