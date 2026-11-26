@@ -6,13 +6,13 @@ LDFLAGS ?=
 SRC := src/main.c src/packet.c src/inflate.c src/png.c src/image.c src/transport.c src/printer.c
 OBJ := $(SRC:.c=.o)
 
-niimprint: $(OBJ)
+niimcli: $(OBJ)
 	$(CC) $(CFLAGS) -o $@ $(OBJ) $(LDFLAGS)
 
 %.o: %.c
 	$(CC) $(CFLAGS) -c -o $@ $<
 
 clean:
-	rm -f $(OBJ) niimprint
+	rm -f $(OBJ) niimcli
 
 .PHONY: clean

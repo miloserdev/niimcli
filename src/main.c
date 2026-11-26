@@ -10,7 +10,7 @@
 static void usage(FILE *out)
 {
     fprintf(out,
-            "Usage: niimprint [OPTIONS]\n"
+            "Usage: niimcli [OPTIONS]\n"
             "\n"
             "Options:\n"
             "  -m, --model MODEL      b1|b18|b21|d11|d110|auto (default: b21)\n"
